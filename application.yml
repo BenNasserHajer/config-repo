@@ -1,0 +1,7 @@
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
+app:
+  message: "Configuration partagée par tous les services"
